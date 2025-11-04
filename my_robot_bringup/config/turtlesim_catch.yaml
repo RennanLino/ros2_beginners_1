@@ -1,0 +1,8 @@
+controller:
+  ros__parameters:
+    catch_closest_turtle_first: True
+
+spawner:
+  ros__parameters:
+    max_turtles: 10
+    spawn_period: 0.5

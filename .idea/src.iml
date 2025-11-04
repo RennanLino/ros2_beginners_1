@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/log" />
+      <excludeFolder url="file://$MODULE_DIR$/my_py_pkg/.vscode" />
+      <excludeFolder url="file://$MODULE_DIR$/my_py_pkg/log" />
+    </content>
+    <content url="file:///opt/ros/humble/lib/python3.10/site-packages">
+      <sourceFolder url="file:///opt/ros/humble/lib/python3.10/site-packages" isTestSource="false" />
+    </content>
+    <content url="file:///opt/ros/humble/local/lib/python3.10/dist-packages">
+      <sourceFolder url="file:///opt/ros/humble/local/lib/python3.10/dist-packages" isTestSource="false" />
+    </content>
+    <orderEntry type="jdk" jdkName="Python 3.10" jdkType="Python SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+  <component name="TestRunnerService">
+    <option name="PROJECT_TEST_RUNNER" value="py.test" />
+  </component>
+</module>
